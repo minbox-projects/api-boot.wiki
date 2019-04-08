@@ -19,3 +19,4 @@ ApiBoot是一款基于SpringBoot1.x、SpringBoot2.x的接口服务集成基础�
   - [ApiBoot Alibaba OSS](https://github.com/hengboy/api-boot/wiki/ApiBoot-Alibaba-Oss)
   - [ApiBoot Alibaba SMS](https://github.com/hengboy/api-boot/wiki/ApiBoot-Alibaba-Sms)
   - [ApiBoot Quartz](https://github.com/hengboy/api-boot/wiki/ApiBoot-Quartz)
+  - [ApiBoot DataSource Switch](https://github.com/hengboy/api-boot/wiki/ApiBoot-DataSource-Switch)
