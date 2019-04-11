@@ -9,7 +9,7 @@
 - ApiBoot Alibaba OSS
     - 上传、下载进度条监听
     - 分片上传
-- ApiBoot Leaf
+- ApiBoot Resource Load
     - 初版发布
 ### 2.0.3.RELEASE
 - ApiBoot Security Oauth
