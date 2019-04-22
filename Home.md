@@ -22,3 +22,4 @@ ApiBoot是一款基于SpringBoot1.x、SpringBoot2.x的接口服务集成基础�
   - [ApiBoot Quartz](https://github.com/hengboy/api-boot/wiki/ApiBoot-Quartz)
   - [ApiBoot DataSource Switch](https://github.com/hengboy/api-boot/wiki/ApiBoot-DataSource-Switch)
   - [ApiBoot Resource Load](https://github.com/hengboy/api-boot/wiki/ApiBoot-Resource-Load)
+  - [ApiBoot Message Push](https://github.com/hengboy/api-boot/wiki/ApiBoot-Message-Push)
