@@ -1,15 +1,19 @@
-### 2.0.6.RC1 更新规划
+### 2.0.7.RC1
+
+- ApiBoot Mybatis Enhance
+  - 重构Mybatis Enhance 数据持久化框架
+  - 提供动态查询、更新、删除数据
+  - 提供方法命名规则查询、统计、删除、更新
+
+### 2.0.6.RC1 正在撸码中~
 
 - ApiBoot Resource Load
   - 集成mybatis-pageable分页插件完成分页对象的资源自动化加载
   - 抽离资源字段赋值为接口定义，可完成自定义返回格式的资源字段赋值
 - ApiBoot Code Builder
   - Code Builder 代码自动生成Maven插件初版发布
-
-- ApiBoot Mybatis Enhance
-  - 重构Mybatis Enhance 数据持久化框架
-  - 提供动态查询、更新、删除数据
-  - 提供方法命名规则查询、统计、删除、更新
+- ApiBoot Request RateLimiter
+  - 接口限流初版发布
 
 ### 2.0.5.RELEASE
 
