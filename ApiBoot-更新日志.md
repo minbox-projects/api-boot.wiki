@@ -14,6 +14,8 @@
   - Code Builder 代码自动生成Maven插件初版发布
 - ApiBoot Request RateLimiter
   - 接口限流初版发布
+- ApiBoot Mybatis Enhance
+  - Mybatis增强ORM初版发布
 
 ### 2.0.5.RELEASE
 
