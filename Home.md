@@ -23,3 +23,6 @@ ApiBoot是一款基于SpringBoot1.x、SpringBoot2.x的接口服务集成基础�
   - [ApiBoot DataSource Switch](https://github.com/hengboy/api-boot/wiki/ApiBoot-DataSource-Switch)
   - [ApiBoot Resource Load](https://github.com/hengboy/api-boot/wiki/ApiBoot-Resource-Load)
   - [ApiBoot Message Push](https://github.com/hengboy/api-boot/wiki/ApiBoot-Message-Push)
+  - [ApiBoot RateLimiter](https://github.com/hengboy/api-boot/wiki/ApiBoot-RateLimiter)
+  - [ApiBoot Mybatis Enhance](https://github.com/hengboy/api-boot/wiki/ApiBoot-Mybatis-Enhance)
+  - [ApiBoot Mybatis Pageable](https://github.com/hengboy/api-boot/wiki/ApiBoot-Mybatis-Pageable)
