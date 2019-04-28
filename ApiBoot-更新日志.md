@@ -1,21 +1,26 @@
 ### 2.0.7.RC1
 
-- ApiBoot Mybatis Enhance
-  - 重构Mybatis Enhance 数据持久化框架
-  - 提供动态查询、更新、删除数据
-  - 提供方法命名规则查询、统计、删除、更新
+- ApiBoot RateLimiter
+  - 支持分布式多服务实例限流
+  - 支持Nacos Config进行动态配置限流
 
-### 2.0.6.RC1 正在撸码中~
+### 2.0.6.RELEASE
 
-- ApiBoot Resource Load
-  - 集成mybatis-pageable分页插件完成分页对象的资源自动化加载
-  - 抽离资源字段赋值为接口定义，可完成自定义返回格式的资源字段赋值
 - ApiBoot Code Builder
   - Code Builder 代码自动生成Maven插件初版发布
+  - 可根据freemarker模板动态生成实体类、Mapper、Service等
 - ApiBoot Request RateLimiter
-  - 接口限流初版发布
+  - 支持配置QPS单服务实例限流
 - ApiBoot Mybatis Enhance
-  - Mybatis增强ORM初版发布
+  - Mybatis增强ORM初版集成
+  - 内置CRUD方法
+  - 支持动态方法查询
+  - 支持动态方法更新
+  - 支持动态方法删除
+  - 可自定义Mapper.xml进行处理复杂业务
+- ApiBoot Mybatis Pageable
+  - Mybatis 自动化分页插件出版本集成
+  - 支持从实体类内自动映射获取分页参数
 
 ### 2.0.5.RELEASE
 
