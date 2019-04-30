@@ -3,7 +3,8 @@
 - ApiBoot RateLimiter
   - 支持分布式多服务实例限流
   - 支持Nacos Config进行动态配置限流
-
+- ApiBoot Mybatis Enhance Codegen
+  - Mybatis Enhance 专属的代码生成器
 ### 2.0.6.RELEASE
 
 - ApiBoot Code Builder
