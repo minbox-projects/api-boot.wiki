@@ -1,10 +1,22 @@
-### 2.0.7.RC1
+### 2.0.8.RC1
 
 - ApiBoot RateLimiter
-  - 支持分布式多服务实例限流
-  - 支持Nacos Config进行动态配置限流
+  - 集成携程阿波罗配置中心，用于限流配置中心
+  - 使用AOP方法切面重构RateLimiter
 - ApiBoot Mybatis Enhance Codegen
-  - Mybatis Enhance 专属的代码生成器
+  - 添加支持生成Swagger文档属性
+
+### 2.0.7.RELEASE
+
+- ApiBoot RateLimiter
+  - 添加Redis Lua脚本分布式限流方式
+  - 修复拦截ApiBoot Swagger静态资源问题
+  - 添加全局限流配置参数
+  - 添加开启全局限流配置
+  - 使用Nacos做分布式限流配置中心，可实时更新限流配置，完成流量突增应对
+- ApiBoot Mybatis Enhance Codegen
+  - 初版发布，专为ApiBoot Mybatis Enhance编写
+
 ### 2.0.6.RELEASE
 
 - ApiBoot Code Builder
