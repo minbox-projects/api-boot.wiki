@@ -1,10 +1,26 @@
-### 2.0.8.RC1
-
+### 2.0.9.RC1
 - ApiBoot RateLimiter
   - 集成携程阿波罗配置中心，用于限流配置中心
-  - 使用AOP方法切面重构RateLimiter
 - ApiBoot Mybatis Enhance Codegen
   - 添加支持生成Swagger文档属性
+
+### 2.0.8.RELEASE
+
+- ApiBoot Security Oauth (自动化安全框架)
+  1. 排除`/webjars/**`路径
+  2. 修复`ApiBootResourceServerAutoConfiguration`自动化配置类，当存在`SecurityUser`类时进行配置实例
+- ApiBoot RateLimiter (分布式限流)
+  1. 底层更换为AOP方式实现，防止与项目拦截器冲突
+  2. 支持流量溢出后自定义响应内容
+  3. 修复部分已知Bug
+- ApiBoot Mybatis Enhance Codegen (代码生成插件)
+  1. 支持生成实体时排除表名前缀
+  2. 支持生成字段时排除列名前缀(排除列名第一个下划线之前的内容)
+  3. 分离数据实体、动态实体生成的文件夹
+  4. 支持生成数据实体时读取列默认值为实体字段默认值
+  5. 添加`java.sql.TimeStamp`类型字段且默认值为`CURRENT_TIMESTAMP`的insertable属性
+- ApiBoot Mybatis Enhance (数据持久化框架)
+  1. 支持插入数据时返回自增主键的值到参数实体主键字段
 
 ### 2.0.7.RELEASE
 
