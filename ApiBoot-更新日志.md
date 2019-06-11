@@ -1,8 +1,13 @@
-### 2.0.9.RC1
-- ApiBoot RateLimiter
-  - 集成携程阿波罗配置中心，用于限流配置中心
+### 2.1.0.RC1
+- ApiBoot MQTT
+  - 初版发布
+### 2.0.9.RELEASE
 - ApiBoot Mybatis Enhance Codegen
-  - 添加支持生成Swagger文档属性
+  - 生成实体默认实现序列化接口
+  - 可指定多表生成实体
+  - 支持自定义模板生成类文件
+- ApiBoot Security Oauth
+  - 支持自定义GrantType授权类型(短信登录、微信登录等)
 
 ### 2.0.8.RELEASE
 
