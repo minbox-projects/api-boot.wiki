@@ -1,6 +1,9 @@
-### 2.1.0.RC1
+### 2.1.1.RC1
 - ApiBoot MQTT
-  - 初版发布
+  - MQTT物联网设备消息交互初版发布
+### 2.1.0.RC1
+- ApiBoot DTCAR
+  - 分布式事务初版发布
 ### 2.0.9.RELEASE
 - ApiBoot Mybatis Enhance Codegen
   - 生成实体默认实现序列化接口
