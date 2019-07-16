@@ -1,9 +1,40 @@
-### 2.1.1.RC1
-- ApiBoot MQTT
-  - MQTT物联网设备消息交互初版发布
-### 2.1.0.RC1
-- ApiBoot DTCAR
-  - 分布式事务初版发布
+### 2.1.1.RELEASE (2019-7-16日发布)
+- ApiBoot Logging 初版发布
+   - 0侵入代码设计
+   - 支持链路日志输出
+   - 支持SpringCloud Openfeign透传日志链路信息
+   - 支持请求完成后多个Order Notice通知请求日志信息
+   - 支持请求异常堆栈信息保存
+   - 支持读取RequestBody内容
+   - 支持读取ResponseBody内容
+   - 支持请求日志关联具体服务Id
+   - 支持自定义存储日志
+- ApiBoot OAuth
+   - 支持Redis存储Token
+   - 支持内存方式、Redis方式配置多客户端
+   - 支持内存方式、Redis方式配置token有效期
+- ApiBoot Mybatis Enhance
+   - 丰富示例
+   - 官网文档更新
+
+
+### 2.1.0.RELEASE（2019-6-25日发布）
+- ApiBoot Mail
+  - 初版发布(集成阿里云邮件服务)
+- ApiBoot Mybatis Pageable
+  - 版本升级
+- ApiBoot Oauth
+  - 修复JDBC方式序列化Token到数据库异常问题
+  - 调整JDBC方式获取Token示例
+- ApiBoot Mybatis Enhance Codegen
+  - 修复生成类乱码问题
+- 依赖升级
+  - SpringBoot -> 2.1.6.RELEASE
+  - druid -> 1.1.17
+  - druid-spring-boot-starter -> 1.1.17
+  - fastjson -> 1.2.58
+  - quartz -> 2.3.1
+  - spring-tx -> 5.1.8.RELEASE
 ### 2.0.9.RELEASE
 - ApiBoot Mybatis Enhance Codegen
   - 生成实体默认实现序列化接口
