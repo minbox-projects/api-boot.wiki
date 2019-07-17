@@ -14,6 +14,7 @@ ApiBoot是一款基于SpringBoot1.x、SpringBoot2.x的接口服务集成基础�
 - [更新日志](https://github.com/hengboy/api-boot/wiki/ApiBoot-%E6%9B%B4%E6%96%B0%E6%97%A5%E5%BF%97)
 - [版本说明](https://github.com/hengboy/api-boot#%E7%89%88%E6%9C%AC%E7%AE%A1%E7%90%86%E8%A7%84%E8%8C%83)
 - 开源组件
+  - [ApiBoot Logging](https://github.com/hengboy/api-boot/wiki/ApiBoot-Logging)
   - [ApiBoot Security Oauth](https://github.com/hengboy/api-boot/wiki/ApiBoot-Security-Oauth)
   - [ApiBoot Swagger](https://github.com/hengboy/api-boot/wiki/ApiBoot-Swagger)
   - [ApiBoot Http Converter](https://github.com/hengboy/api-boot/wiki/ApiBoot-Http-Converter)
